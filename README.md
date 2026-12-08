@@ -22,7 +22,7 @@
 <ul>
   <li>Building <b>StartupForge</b>, a startup showcase platform, on <b>Next.js 15 App Router</b>.</li>
   <li>Exploring <b>PostgreSQL</b>, <b>Prisma</b>, and deeper <b>TypeScript</b> patterns.</li>
-  <li>Studying <b>Computer Science & Engineering</b> — Semester 2.2.</li>
+  <li>Studying <b>Computer Science & Engineering</b> — Semester 3.1.</li>
   <li>Contributing to <b>open-source projects</b> and building in public.</li>
 </ul>
 
